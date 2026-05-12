@@ -1,0 +1,11 @@
+# 外部子仓库（分别管理，不纳入本仓库版本控制）
+tgoskits/
+linux-compatible-testsuit/
+
+# 开发依赖缓存
+test_results/
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
